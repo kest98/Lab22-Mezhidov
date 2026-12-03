@@ -32,4 +32,4 @@ Dictionary и HashSet в C#.
 
 ## Результат
 
-![Результат программы](img/result-Ivanov.png)
+![Результат программы](img/result-Mezhidov.png)
